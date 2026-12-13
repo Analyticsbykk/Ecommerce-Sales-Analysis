@@ -104,7 +104,6 @@ The slicers allow users to filter the dashboard and explore different aspects of
 
 ![E-Commerce Sales Dashboard](Ecommerce_Sales_Dashboard.png)
 
-
 ## Skills Demonstrated
 
 - Data Cleaning and Validation
